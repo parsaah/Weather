@@ -1,0 +1,4 @@
+ALTER TABLE weather_station
+    ALTER COLUMN observed_at TYPE TIMESTAMPTZ,
+    ALTER COLUMN created_at TYPE TIMESTAMPTZ,
+    ALTER COLUMN updated_at TYPE TIMESTAMPTZ;
